@@ -15,6 +15,8 @@ IMERGEA helps AI clients and embedded agents provide:
 
 - MCP endpoint: `https://imergea.com/mcp/`
 - Server metadata: `https://imergea.com/mcp/server.json`
+- Official MCP Registry name: `com.imergea/ma-advisory`
+- Official MCP Registry version: `0.7.1`
 - Human website: `https://imergea.com/`
 - Advisory products and prices: `https://imergea.com/consulting-booking.html`
 - Partner applications and deal referrals: `https://imergea.com/refer/refer.html`
