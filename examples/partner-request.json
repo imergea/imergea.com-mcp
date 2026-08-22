@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_partner_application",
+    "arguments": {
+      "language": "en",
+      "profile_summary": "Independent M&A consultant with valuation, deal preparation and cross-border transaction experience seeking advisory assignments.",
+      "mandate_types": ["sell_side", "buy_side"],
+      "contribution_blocks": ["valuation_financial_analysis", "preparation_documentation"],
+      "linkedin_profile_ready": true
+    }
+  }
+}

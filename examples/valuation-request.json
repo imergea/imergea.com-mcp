@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_business_valuation",
+    "arguments": {
+      "language": "en",
+      "industry": "manufacturing",
+      "geography": "europe",
+      "revenue": 2000000,
+      "ebitda": 300000
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_transaction_readiness",
+    "arguments": {
+      "language": "en",
+      "governance": 3,
+      "financials": 2,
+      "contracts": 3,
+      "management": 2,
+      "operations": 3,
+      "legal": 3,
+      "strategy": 4
+    }
+  }
+}

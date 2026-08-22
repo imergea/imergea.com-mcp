@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_refer_deal",
+    "arguments": {
+      "language": "en",
+      "opportunity_summary": "Founder-owned industrial SME considering a confidential majority sale in Europe.",
+      "mandate_type": "sell_side",
+      "authorised_to_refer": true
+    }
+  }
+}
