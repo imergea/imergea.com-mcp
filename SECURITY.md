@@ -10,6 +10,8 @@ The MCP server is public and read-only. It does not require an API key and does 
 
 Do not send card details, passwords, API keys, confidential documents, passport data or third-party personal information through the MCP server or an LLM conversation.
 
+For strategic assessments, use anonymous scenarios and omit financial figures unless needed. Use synthetic examples in public issues. Never include a private signing key, publisher token or `.env` file in this repository.
+
 Human handoffs, consent and secure Stripe Checkout occur only on `imergea.com`.
 
 ## Reporting a vulnerability

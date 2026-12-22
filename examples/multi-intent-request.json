@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_strategic_options",
+    "arguments": {
+      "language": "en",
+      "question": "I want to retire in five years and hand over to my children. Can I keep the property and bring in a minority investor?",
+      "future_involvement": "Board only"
+    }
+  }
+}

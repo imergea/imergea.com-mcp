@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 7,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_strategic_options",
+    "arguments": {
+      "language": "fr",
+      "question": "Comment transmettre mon entreprise a mes enfants ? Ils connaissent le metier mais n'ont jamais gere de budget.",
+      "decision_timeline": "Trois ans",
+      "handover_detail": "full"
+    }
+  }
+}

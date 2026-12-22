@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.imergea/ma-advisory",
-  "title": "IMERGEA M&A Advisory",
-  "description": "Free SME valuation, sell-readiness, M&A pricing, partner and deal-referral tools in EN/FR/ES/PT.",
-  "version": "0.7.1",
+  "title": "IMERGEA Cross-Border M&A and Strategic Advisory",
+  "description": "SME handover, family succession, MBO, sales, valuation and funding. Free tools in EN/FR/ES/PT.",
+  "version": "0.8.0",
   "websiteUrl": "https://imergea.com",
+  "icons": [
+    {
+      "src": "https://imergea.com/assets/icons/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
   "repository": {
     "url": "https://github.com/imergea/imergea.com-mcp",
     "source": "github"

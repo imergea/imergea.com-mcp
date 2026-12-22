@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 6,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_strategic_options",
+    "arguments": {
+      "language": "en",
+      "question": "How do I hand over my business? I have not chosen a successor yet.",
+      "handover_route": "compare",
+      "handover_detail": "brief"
+    }
+  }
+}

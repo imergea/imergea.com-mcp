@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 9,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_strategic_options",
+    "arguments": {
+      "language": "pt",
+      "question": "Como preparar a passagem de comando ao comprador externo? Os principais clientes ainda dependem de mim.",
+      "handover_route": "external",
+      "handover_detail": "full"
+    }
+  }
+}

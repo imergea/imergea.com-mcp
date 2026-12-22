@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 8,
+  "method": "tools/call",
+  "params": {
+    "name": "imergea_assess_strategic_options",
+    "arguments": {
+      "language": "es",
+      "question": "Pueden mis directivos comprar la empresa? Como comprobar si pueden pagar la deuda si bajan las ventas?",
+      "handover_route": "mbo",
+      "handover_detail": "full"
+    }
+  }
+}
